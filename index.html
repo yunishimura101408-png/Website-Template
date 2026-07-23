@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silveira Plumbing & Drainage — 24/7 Emergency Plumber | Lower Mainland, BC</title>
+  <meta name="description" content="Silveira Plumbing & Drainage — 24/7 emergency plumbing, drain cleaning, water heater service, and more. trusted local plumber. Call (778) 228-9544.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 950:'#0F1C2E', 900:'#152538', 800:'#1B2E44', 700:'#243B54', 600:'#2E4A66' },
+            copper: { DEFAULT:'#2B7CB8', hover:'#2468A0', light:'#E8F2FA', glow:'#2B7CB820', dark:'#1E5F8E' },
+            slate: { 150:'#EBEEF3', 250:'#D5DAE3' },
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    html { scroll-behavior: smooth; }
+
+    .mobile-nav { transform: translateX(100%); transition: transform 0.3s ease; }
+    .mobile-nav.open { transform: translateX(0); }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+      .reveal.visible { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    input:focus, select:focus, textarea:focus { outline: 2px solid #2B7CB8; outline-offset: 1px; }
+
+    .ba-slider { position: relative; overflow: hidden; cursor: col-resize; -webkit-user-select: none; user-select: none; }
+    .ba-slider img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .ba-after { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    .ba-after img { position: absolute; top: 0; right: 0; width: 100%; height: 100%; }
+    .ba-handle { position: absolute; top: 0; bottom: 0; width: 3px; background: #2B7CB8; z-index: 10; cursor: col-resize; }
+    .ba-handle::after { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 40px; height: 40px; background: #2B7CB8; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+    .ba-handle svg { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; }
+    .ba-label { position: absolute; bottom: 12px; padding: 4px 14px; border-radius: 999px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #fff; z-index: 5; pointer-events: none; }
+    .ba-label-before { left: 12px; background: rgba(15,28,46,0.75); }
+    .ba-label-after { right: 12px; background: #2B7CB8; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- ========== TOP BAR ========== -->
+  <div class="bg-brand-950 text-gray-400 text-xs py-2 hidden lg:block">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-copper" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+          Open 24/7 — Emergency Service Available
+        </span>
+        <span class="flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-copper" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+          Serving the Lower Mainland, BC
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span>Locally Owned &amp; Operated</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 lg:h-[72px]">
+      <a href="#" class="flex items-center gap-3 shrink-0">
+        <img src="logo.png" alt="Silveira logo" class="w-10 h-10 rounded-lg object-cover">
+        <div class="leading-tight">
+          <span class="font-display font-bold text-brand-950 text-lg">Silveira</span>
+          <span class="block text-gray-500 text-[10px] tracking-[0.2em] uppercase">Plumbing & Drainage</span>
+        </div>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7">
+        <a href="#" class="text-gray-700 hover:text-brand-950 text-[13px] font-medium transition-colors">Home</a>
+        <a href="#about" class="text-gray-700 hover:text-brand-950 text-[13px] font-medium transition-colors">About</a>
+        <a href="#services" class="text-gray-700 hover:text-brand-950 text-[13px] font-medium transition-colors">Services</a>
+        <a href="#reviews" class="text-gray-700 hover:text-brand-950 text-[13px] font-medium transition-colors">Reviews</a>
+        <a href="#contact" class="text-gray-700 hover:text-brand-950 text-[13px] font-medium transition-colors">Contact</a>
+      </div>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="tel:7782289544" class="flex items-center gap-2 bg-copper hover:bg-copper-hover text-white font-bold text-sm px-6 py-3 rounded-lg transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+          (778) 228-9544
+        </a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden text-brand-950 p-2" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+      </button>
+    </div>
+    <div id="mobileNav" class="mobile-nav fixed top-0 right-0 w-72 h-full bg-brand-950 z-50 p-6 lg:hidden">
+      <button id="closeBtn" class="text-white mb-8" aria-label="Close menu"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 18 18 6M6 6l12 12"/></svg></button>
+      <div class="flex flex-col gap-5">
+        <a href="#" class="text-white text-lg font-medium mnav">Home</a>
+        <a href="#about" class="text-white text-lg font-medium mnav">About</a>
+        <a href="#services" class="text-white text-lg font-medium mnav">Services</a>
+        <a href="#reviews" class="text-white text-lg font-medium mnav">Reviews</a>
+        <a href="#contact" class="text-white text-lg font-medium mnav">Contact</a>
+        <hr class="border-brand-700 my-2">
+        <a href="tel:7782289544" class="text-copper font-semibold text-lg">(778) 228-9544</a>
+        <a href="#contact" class="bg-copper text-white font-bold text-center py-3 rounded-lg mnav">Request Service</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="relative bg-brand-950 overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1920&q=80" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="absolute inset-0 bg-brand-950/80"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <!-- Left: headline -->
+        <div>
+          <div class="flex items-center gap-2 mb-6">
+            <span class="text-copper font-semibold text-sm tracking-wider uppercase">Silveira Plumbing &amp; Drainage</span>
+          </div>
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.5rem] text-white leading-[1.08] mb-6">
+            Fast &amp; Reliable<br>Plumbing Service
+          </h1>
+          <p class="text-gray-300 text-lg leading-relaxed mb-8 max-w-md">
+            24/7 emergency plumbing, drain cleaning, and repairs. Trusted by homeowners across the Lower Mainland. Call us — we'll be there fast.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="tel:7782289544" class="bg-copper hover:bg-copper-hover text-white font-bold text-base px-8 py-4 rounded-lg transition-colors text-center flex items-center justify-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+              Call Now
+            </a>
+            <a href="#contact" class="border-2 border-white/25 hover:border-white/50 text-white font-semibold text-base px-8 py-4 rounded-lg transition-colors text-center">Request Service</a>
+          </div>
+        </div>
+
+        <!-- Right: quote form -->
+        <div class="bg-white rounded-2xl p-7 shadow-2xl">
+          <h2 class="font-display font-bold text-xl text-brand-950 mb-1">Request Service Today</h2>
+          <p class="text-gray-500 text-sm mb-5">Fill in the form and we'll get back to you fast.</p>
+          <form id="heroForm" class="space-y-4">
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="hname" class="block text-xs font-semibold text-gray-700 mb-1 uppercase tracking-wider">Name</label>
+                <input type="text" id="hname" name="name" placeholder="Your name" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm">
+              </div>
+              <div>
+                <label for="hphone" class="block text-xs font-semibold text-gray-700 mb-1 uppercase tracking-wider">Phone</label>
+                <input type="tel" id="hphone" name="phone" placeholder="Your phone" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm">
+              </div>
+            </div>
+            <div>
+              <label for="hemail" class="block text-xs font-semibold text-gray-700 mb-1 uppercase tracking-wider">Email</label>
+              <input type="email" id="hemail" name="email" placeholder="Your email" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm">
+            </div>
+            <div>
+              <label for="hservice" class="block text-xs font-semibold text-gray-700 mb-1 uppercase tracking-wider">Service Needed</label>
+              <select id="hservice" name="service" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm bg-white">
+                <option value="">Select a service</option>
+                <option>Drain Cleaning</option>
+                <option>Pipe Repair / Leak</option>
+                <option>Water Heater</option>
+                <option>Toilet Installation / Repair</option>
+                <option>Faucet / Sink Installation</option>
+                <option>Shower / Bathtub</option>
+                <option>Camera Inspection</option>
+                <option>Emergency Plumbing</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <button type="submit" class="w-full bg-copper hover:bg-copper-hover text-white font-bold py-3 rounded-lg transition-colors text-sm uppercase tracking-wider">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BAR ========== -->
+  <section class="bg-brand-950 py-6 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div class="flex flex-col items-center gap-2">
+          <svg class="w-7 h-7 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+          <span class="text-white font-semibold text-sm">24/7 Emergency</span>
+          <span class="text-gray-500 text-xs">Always available</span>
+        </div>
+        <div class="flex flex-col items-center gap-2">
+          <svg class="w-7 h-7 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg>
+          <span class="text-white font-semibold text-sm">Honest Pricing</span>
+          <span class="text-gray-500 text-xs">No hidden fees</span>
+        </div>
+        <div class="flex flex-col items-center gap-2">
+          <svg class="w-7 h-7 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+          <span class="text-white font-semibold text-sm">Locally Owned</span>
+          <span class="text-gray-500 text-xs">Lower Mainland</span>
+        </div>
+        <div class="flex flex-col items-center gap-2">
+          <svg class="w-7 h-7 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Z"/></svg>
+          <span class="text-white font-semibold text-sm">Clean &amp; Tidy</span>
+          <span class="text-gray-500 text-xs">Always cleans up</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS MARQUEE ========== -->
+  <section class="py-8 bg-copper-light border-y border-copper/15 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="flex items-start gap-3">
+          <span class="text-yellow-500 text-lg shrink-0">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p class="text-gray-700 text-sm italic">"Dealing with Steven was a great experience from start to finish. He was very easy to talk to, honest, and clearly passionate about the work he does."</p>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="text-yellow-500 text-lg shrink-0">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p class="text-gray-700 text-sm italic">"Only honest plumber that I came across. His pricing was very fair and did a fine job. I would recommend him to anyone."</p>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="text-yellow-500 text-lg shrink-0">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p class="text-gray-700 text-sm italic">"Steven is an honest and highly skilled plumber. He always considers our budget and comfort level before starting the job. Highly recommend!"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center reveal">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Professional plumber at work" class="rounded-2xl shadow-lg w-full aspect-[4/3] object-cover">
+          <div class="absolute -bottom-4 -right-4 bg-copper text-white font-display font-bold text-sm px-5 py-3 rounded-xl shadow-lg">
+            24/7 Service
+          </div>
+        </div>
+        <div>
+          <span class="text-copper font-semibold text-sm tracking-wider uppercase">About Silveira</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-950 mt-2 mb-6">Your Local Plumber You Can Trust</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Silveira Plumbing & Drainage is a hands-on team that's built its reputation on honest work, fair pricing, and always showing up when you need them most.
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-8">
+            Whether it's a clogged drain at midnight or a water heater that needs replacing, we respond fast and get the job done right. We never upsell, always clean up, and treat every home like our own. That's why customers keep calling back.
+          </p>
+          <div class="grid grid-cols-3 gap-6">
+            <div class="text-center">
+              <div class="font-display font-bold text-3xl text-brand-950">24/7</div>
+              <div class="text-gray-500 text-sm mt-1">Availability</div>
+            </div>
+            <div class="text-center">
+              <div class="font-display font-bold text-3xl text-brand-950">100%</div>
+              <div class="text-gray-500 text-sm mt-1">Satisfaction</div>
+            </div>
+            <div class="text-center">
+              <div class="font-display font-bold text-3xl text-brand-950">24/7</div>
+              <div class="text-gray-500 text-sm mt-1">Emergency Calls</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="py-20 lg:py-28 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="text-copper font-semibold text-sm tracking-wider uppercase">What We Do</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-950 mt-2">Our Plumbing Services</h2>
+        <p class="text-gray-500 mt-3 max-w-lg mx-auto">From quick fixes to full installations — we handle it all.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+        <!-- Service cards -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 group hover:shadow-md transition-shadow">
+          <div class="aspect-[3/2] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=600&q=80" alt="Drain cleaning" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Drain Cleaning</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Clogged kitchen sink, bathtub, or toilet? We clear blockages fast using professional tools and techniques.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 group hover:shadow-md transition-shadow">
+          <div class="aspect-[3/2] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=600&q=80" alt="Pipe repair" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Pipe Repair &amp; Leaks</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">From minor drips to major leaks — we find the source, fix it properly, and make sure it stays fixed.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 group hover:shadow-md transition-shadow">
+          <div class="aspect-[3/2] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1585128792020-803d29415281?auto=format&fit=crop&w=600&q=80" alt="Water heater" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Water Heater Service</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Installation, repair, and replacement of hot water tanks. We'll keep your hot water flowing.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 group hover:shadow-md transition-shadow">
+          <div class="aspect-[3/2] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Fixture installation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Faucets &amp; Fixtures</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">New faucet, sink, or toilet installation. We handle all fixture work with precision and care.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 group hover:shadow-md transition-shadow">
+          <div class="aspect-[3/2] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=80" alt="Camera inspection" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Camera Inspection</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">We use camera technology to inspect your drain lines and sewer pipes — diagnose the problem before digging.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 group hover:shadow-md transition-shadow">
+          <div class="aspect-[3/2] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Emergency plumbing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Emergency Service</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Burst pipe at midnight? Flooded kitchen on a weekend? Call us anytime — we respond fast, day or night.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BEFORE & AFTER ========== -->
+  <section class="py-20 lg:py-28 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-copper font-semibold text-sm tracking-wider uppercase">Our Work</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-950 mt-2">Before &amp; After</h2>
+        <p class="text-gray-500 mt-3 max-w-lg mx-auto">Drag the slider to see the transformation.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div>
+          <div class="ba-slider rounded-2xl aspect-[4/5]" data-ba>
+            <img src="drain-before.png" alt="Before — clogged drain with dirty water">
+            <div class="ba-after"><img src="drain-after.png" alt="After — drain cleared and clean"></div>
+            <div class="ba-handle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M8 5l-5 7 5 7"/><path d="M16 5l5 7-5 7"/></svg></div>
+            <span class="ba-label ba-label-before">Before</span>
+            <span class="ba-label ba-label-after">After</span>
+          </div>
+          <h3 class="font-display font-bold text-brand-950 mt-5 mb-1 text-center">Drain Cleaning</h3>
+          <p class="text-gray-500 text-sm text-center">Clogged drain cleared and restored to full flow — same drain, completely different result.</p>
+        </div>
+        <div>
+          <div class="ba-slider rounded-2xl aspect-[4/5]" data-ba>
+            <img src="sink-before.png" alt="Before — kitchen sink full of dirty standing water">
+            <div class="ba-after"><img src="sink-after.png" alt="After — kitchen sink clean and clear"></div>
+            <div class="ba-handle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M8 5l-5 7 5 7"/><path d="M16 5l5 7-5 7"/></svg></div>
+            <span class="ba-label ba-label-before">Before</span>
+            <span class="ba-label ba-label-after">After</span>
+          </div>
+          <h3 class="font-display font-bold text-brand-950 mt-5 mb-1 text-center">Kitchen Sink</h3>
+          <p class="text-gray-500 text-sm text-center">Backed-up kitchen sink unclogged and restored to spotless condition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section class="py-20 lg:py-28 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="text-copper font-semibold text-sm tracking-wider uppercase">How It Works</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-950 mt-2">Getting Started Is Easy</h2>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-8 max-w-3xl mx-auto">
+        <div class="text-center">
+          <div class="w-14 h-14 bg-copper text-white font-display font-bold text-xl rounded-full flex items-center justify-center mx-auto mb-4">1</div>
+          <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Call or Message</h3>
+          <p class="text-gray-500 text-sm">Reach out by phone or form. Tell us what's going on.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 bg-copper text-white font-display font-bold text-xl rounded-full flex items-center justify-center mx-auto mb-4">2</div>
+          <h3 class="font-display font-bold text-lg text-brand-950 mb-2">Get a Quote</h3>
+          <p class="text-gray-500 text-sm">We give you a fair, upfront quote — no surprises, no upselling.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 bg-copper text-white font-display font-bold text-xl rounded-full flex items-center justify-center mx-auto mb-4">3</div>
+          <h3 class="font-display font-bold text-lg text-brand-950 mb-2">We Fix It</h3>
+          <p class="text-gray-500 text-sm">Professional work, done efficiently. We always clean up after ourselves.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="reviews" class="py-20 lg:py-28 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="text-copper font-semibold text-sm tracking-wider uppercase">Testimonials</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-950 mt-2">What Our Customers Say</h2>
+        <p class="text-gray-500 mt-3">Real feedback from real homeowners</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+          <div class="flex gap-0.5 mb-3"><span class="text-yellow-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">"I usually feel a bit nervous dealing with tradespeople, but dealing with Steven was a great experience from start to finish. He was very easy to talk to, honest, and clearly passionate about the work he does."</p>
+          <div class="flex items-center gap-3 border-t border-gray-100 pt-4">
+            <div class="w-9 h-9 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">D</div>
+            <div><div class="text-brand-950 font-semibold text-sm">D Ang</div><div class="text-gray-400 text-xs flex items-center gap-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Verified</div></div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+          <div class="flex gap-0.5 mb-3"><span class="text-yellow-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">"Steven was fantastic! Not only was he professional but he was also so friendly. He knew exactly what he was doing and was in and out in an hour. I am already planning on using him to help with my father's sink."</p>
+          <div class="flex items-center gap-3 border-t border-gray-100 pt-4">
+            <div class="w-9 h-9 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">S</div>
+            <div><div class="text-brand-950 font-semibold text-sm">Susan Nguyen</div><div class="text-gray-400 text-xs flex items-center gap-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Verified</div></div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+          <div class="flex gap-0.5 mb-3"><span class="text-yellow-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">"Steven has done a few major jobs for us — a new shower system, dishwasher installation, new taps on the bathroom sink. He is always very timely, professional, and friendly. His skills are absolutely top-notch."</p>
+          <div class="flex items-center gap-3 border-t border-gray-100 pt-4">
+            <div class="w-9 h-9 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">B</div>
+            <div><div class="text-brand-950 font-semibold text-sm">Ben Wood</div><div class="text-gray-400 text-xs flex items-center gap-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Verified</div></div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+          <div class="flex gap-0.5 mb-3"><span class="text-yellow-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">"Only honest plumber that I came across. He worked at our business and home. His pricing was very fair and did a fine job. When needed he would always try his best to help especially when things break down on weekends."</p>
+          <div class="flex items-center gap-3 border-t border-gray-100 pt-4">
+            <div class="w-9 h-9 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">F</div>
+            <div><div class="text-brand-950 font-semibold text-sm">Francis Junkeer</div><div class="text-gray-400 text-xs flex items-center gap-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Verified</div></div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+          <div class="flex gap-0.5 mb-3"><span class="text-yellow-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">"Steven is an honest and highly skilled plumber and a wonderful human being! He has helped us with several tricky issues and he always considers our budget and comfort level before starting the job."</p>
+          <div class="flex items-center gap-3 border-t border-gray-100 pt-4">
+            <div class="w-9 h-9 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">S</div>
+            <div><div class="text-brand-950 font-semibold text-sm">Sarah Richards</div><div class="text-gray-400 text-xs flex items-center gap-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Verified</div></div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+          <div class="flex gap-0.5 mb-3"><span class="text-yellow-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">"Steven came in under estimate, kept us up to date on when he'd be here, and was clear about what the problem was. I really appreciated how efficient he was and he completely cleaned up after the work. We will hire him again without question."</p>
+          <div class="flex items-center gap-3 border-t border-gray-100 pt-4">
+            <div class="w-9 h-9 bg-copper/10 rounded-full flex items-center justify-center text-copper font-bold text-sm">M</div>
+            <div><div class="text-brand-950 font-semibold text-sm">Mark Reid</div><div class="text-gray-400 text-xs flex items-center gap-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Verified</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="py-20 lg:py-28 bg-brand-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 reveal">
+        <div>
+          <span class="text-copper font-semibold text-sm tracking-wider uppercase">Get In Touch</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2 mb-6">Need a Plumber? Call Us.</h2>
+          <p class="text-gray-400 leading-relaxed mb-10">Whether it's an emergency or a planned job, reach out and we'll get back to you fast. Most calls are answered right away.</p>
+
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-copper/15 rounded-lg flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-copper" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+              </div>
+              <div>
+                <div class="text-white font-semibold">Phone</div>
+                <a href="tel:7782289544" class="text-gray-400 text-sm hover:text-copper transition-colors">(778) 228-9544</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-copper/15 rounded-lg flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-copper" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+              </div>
+              <div>
+                <div class="text-white font-semibold">Hours</div>
+                <div class="text-gray-400 text-sm">Open 24/7 — Emergency service available</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-copper/15 rounded-lg flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-copper" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+              </div>
+              <div>
+                <div class="text-white font-semibold">Service Area</div>
+                <div class="text-gray-400 text-sm">Lower Mainland, BC</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-xl">
+          <h3 class="font-display font-bold text-xl text-brand-950 mb-5">Request Service</h3>
+          <form id="contactForm" class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="cfname" class="block text-sm font-semibold text-gray-700 mb-1.5">First Name</label>
+                <input type="text" id="cfname" name="fname" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm">
+              </div>
+              <div>
+                <label for="clname" class="block text-sm font-semibold text-gray-700 mb-1.5">Last Name</label>
+                <input type="text" id="clname" name="lname" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm">
+              </div>
+            </div>
+            <div>
+              <label for="cphone" class="block text-sm font-semibold text-gray-700 mb-1.5">Phone Number</label>
+              <input type="tel" id="cphone" name="phone" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm">
+            </div>
+            <div>
+              <label for="cservice" class="block text-sm font-semibold text-gray-700 mb-1.5">Service Needed</label>
+              <select id="cservice" name="service" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm bg-white">
+                <option value="">Select a service</option>
+                <option>Drain Cleaning</option>
+                <option>Pipe Repair / Leak</option>
+                <option>Water Heater</option>
+                <option>Toilet Installation / Repair</option>
+                <option>Faucet / Sink Installation</option>
+                <option>Shower / Bathtub</option>
+                <option>Camera Inspection</option>
+                <option>Emergency Plumbing</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cmessage" class="block text-sm font-semibold text-gray-700 mb-1.5">Describe the Issue</label>
+              <textarea id="cmessage" name="message" rows="4" placeholder="e.g. Kitchen sink is clogged and backing up..." class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-copper hover:bg-copper-hover text-white font-bold py-3.5 rounded-lg transition-colors text-sm">Send Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BANNER ========== -->
+  <section class="bg-copper py-14 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mb-4">Plumbing Emergency? Don't Wait.</h2>
+      <p class="text-white/80 mb-8 max-w-lg mx-auto">We're available 24/7. Call now and get fast, honest service from a plumber you can trust.</p>
+      <a href="tel:7782289544" class="inline-flex items-center gap-2 bg-white text-copper font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+        Call (778) 228-9544
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-brand-950 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-copper rounded-lg flex items-center justify-center">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z"/></svg>
+            </div>
+            <div class="leading-tight">
+              <span class="font-display font-bold text-white text-lg">Silveira</span>
+              <span class="block text-gray-400 text-[10px] tracking-[0.2em] uppercase">Plumbing & Drainage</span>
+            </div>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">24/7 emergency plumbing service. Trusted by homeowners across the Lower Mainland.</p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-semibold mb-4">Services</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">Drain Cleaning</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Pipe Repair &amp; Leaks</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Water Heater Service</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Faucets &amp; Fixtures</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Camera Inspection</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Emergency Service</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-semibold mb-4">Service Area</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li>Lower Mainland</li>
+            <li>Tri-Cities</li>
+            <li>Vancouver</li>
+            <li>Burnaby</li>
+            <li>Surrey</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="tel:7782289544" class="hover:text-white transition-colors">(778) 228-9544</a></li>
+            <li>Open 24/7</li>
+            <li>Emergency service available</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-brand-800 pt-6 text-center">
+        <p class="text-gray-500 text-sm">&copy; 2026 Silveira Plumbing & Drainage. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const closeBtn = document.getElementById('closeBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+    closeBtn.addEventListener('click', () => mobileNav.classList.remove('open'));
+    document.querySelectorAll('.mnav').forEach(l => l.addEventListener('click', () => mobileNav.classList.remove('open')));
+
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+      }, { threshold: 0.1, rootMargin: '0px 0px 50px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    }
+    setTimeout(() => { document.querySelectorAll('.reveal:not(.visible)').forEach(el => el.classList.add('visible')); }, 1500);
+
+    document.getElementById('heroForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("Thank you! We'll get back to you shortly.");
+      this.reset();
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("Thank you! We'll get back to you shortly.");
+      this.reset();
+    });
+
+    document.querySelectorAll('[data-ba]').forEach(function(slider) {
+      var afterEl = slider.querySelector('.ba-after');
+      var handle = slider.querySelector('.ba-handle');
+      var dragging = false;
+
+      function setPosition(x) {
+        var rect = slider.getBoundingClientRect();
+        var pct = Math.max(0, Math.min(1, (x - rect.left) / rect.width));
+        afterEl.style.clipPath = 'inset(0 0 0 ' + (pct * 100) + '%)';
+        handle.style.left = (pct * 100) + '%';
+      }
+
+      afterEl.style.clipPath = 'inset(0 0 0 50%)';
+      handle.style.left = '50%';
+
+      slider.addEventListener('mousedown', function(e) { dragging = true; setPosition(e.clientX); e.preventDefault(); });
+      window.addEventListener('mousemove', function(e) { if (dragging) setPosition(e.clientX); });
+      window.addEventListener('mouseup', function() { dragging = false; });
+
+      slider.addEventListener('touchstart', function(e) { dragging = true; setPosition(e.touches[0].clientX); }, {passive: true});
+      window.addEventListener('touchmove', function(e) { if (dragging) setPosition(e.touches[0].clientX); }, {passive: true});
+      window.addEventListener('touchend', function() { dragging = false; });
+    });
+  </script>
+
+</body>
+</html>
